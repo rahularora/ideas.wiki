@@ -22,9 +22,15 @@ Competitors (50+)
 
 Reference - https://www.indiehackers.com/businesses/apex-ping (Founded Oct 2016)
 
-**2. Habit tracker **
+**2. Habit tracker**
 
 Multiple players but not every app works for everyone. Simple habit tracking. 
 UX is the differentiator and also, multi-platform support. 
 
 Reference - https://www.indiehackers.com/businesses/everydaycheck (Founded 2017)
+
+**3. Idea validator**
+
+Not everybody knows how to validate ideas. Guide them using checklist (just like a launchpad). At the end, use survey tools to validate idea once they decided demographics based on the checklist. 
+
+Reference - https://www.indiehackers.com/businesses/ideacheck-io (This is one of the feature)
