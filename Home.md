@@ -34,3 +34,7 @@ Reference - https://www.indiehackers.com/businesses/everydaycheck (Founded 2017)
 Not everybody knows how to validate ideas. Guide them using checklist (just like a launchpad). At the end, use survey tools to validate idea once they decided demographics based on the checklist. 
 
 Reference - https://www.indiehackers.com/businesses/ideacheck-io (This is one of the feature)
+
+**4. Landlord property mgmt service**
+
+https://cozy.co/features-pricing
