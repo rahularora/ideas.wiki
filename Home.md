@@ -9,9 +9,22 @@ Features -
 4. Slack/RSS/Pagerduty/SMS/Email notification
 5. Distributed reporting
 6. Weekly/Monthly reports
-7. Whitelist dashboards - for freelancer to give to customers
+7. Whitelist dashboards - for freelancer to give to customers (Don't know who does this)
+8. API for developers (uptimerobot)
+9. Pagespeed monitoring
 
 This is nothing new as there are lot of players. But every player has customers so its a good $500/month service if you have 50 customers at $10/month.
 
-Reference - https://www.indiehackers.com/businesses/apex-ping
+Competitors (50+)
+* https://www.pingdom.com/
+* https://uptimerobot.com/
+* https://www.statuscake.com/
 
+Reference - https://www.indiehackers.com/businesses/apex-ping (Founded Oct 2016)
+
+**2. Habit tracker **
+
+Multiple players but not every app works for everyone. Simple habit tracking. 
+UX is the differentiator and also, multi-platform support. 
+
+Reference - https://www.indiehackers.com/businesses/everydaycheck (Founded 2017)
