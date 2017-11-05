@@ -20,6 +20,8 @@ Competitors (50+)
 * https://uptimerobot.com/
 * https://www.statuscake.com/
 
+Something similar - https://brokenlink.io/
+
 Reference - https://www.indiehackers.com/businesses/apex-ping (Founded Oct 2016)
 
 **2. Habit tracker**
@@ -32,6 +34,9 @@ Reference - https://www.indiehackers.com/businesses/everydaycheck (Founded 2017)
 **3. Idea validator**
 
 Not everybody knows how to validate ideas. Guide them using checklist (just like a launchpad). At the end, use survey tools to validate idea once they decided demographics based on the checklist. 
+
+https://www.indiehackers.com/forum/what-s-on-your-idea-validation-checklist-c16137b637
+https://medium.com/@earlydays_io/idea-checklist-39e056b5f83a
 
 Reference - https://www.indiehackers.com/businesses/ideacheck-io (This is one of the feature)
 
