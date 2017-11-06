@@ -73,6 +73,8 @@ Reference -
 1. https://www.producthunt.com/posts/lettersnap-ocr
 2. https://www.producthunt.com/posts/scanr
 
+**7. Doodling over real-world monuments using AR**
+
 ### Old ideas
 **1.Teaching dynamic programming - video-series/book**
 Dynamic programming is the most challenging programming paradigm ever created and the one everybody needs to study for interviews. There are 40-50 problems associated and the places where they have all these problems listed (like geeksforgeeks etc), there are no proper notes associated, just pseudocode and code. 
@@ -97,6 +99,18 @@ Maybe write a book after 100 successful letters and give it away for $1.99-4.99
 
 **6.Invoicing and Inventory mgmt app**
 The new generation has now entered India's business circle. Tally/Busy are not UI/UX friendly anymore. Also no iOS/android support. SMS order support.
+
+### Found this on other idea walls ###
+I was fortunate enough (as a philosophy major) to land a software developer job (CS minor) coming out of college. I made way more money than I needed, so I started investigating charities to donate to. I found the whole process of getting involved in philanthropy kind of frustrating. That led to me creating Sublime Fund[1] with some friends. It's pretty bare bones right now, but it's something that feels meaningful to me, and I'm happy to invest time into making it better.
+[1] https://sublimefund.org
+
+I solved my own problem. I cut the cord two years ago, but I love to watch college football. When doing research this year to figure out where to stream each game, I realized that a lot of people would be doing this same research.
+I built [https://wherecaniwatchmy.team] as a site specifically for determining which streaming service is best for watching a specific sports team.
+I'm no entrepreneur, but I think it's something that could actually turn into a basic side income.
+
+Email marketing using Amazon SES https://emailoctopus.com/
+
+
 
 ### Ideas I don't know how/why haven't been implemented. Maybe some limitation involved
 
